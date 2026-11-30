@@ -1,0 +1,45 @@
+/*general styling*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    background:#ffffff;
+    color: #222;
+}
+a{
+    text-decoration:none;
+}
+/*navbar*/
+header{
+    background:white;
+    box-shadow:0 2px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar{
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+}
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color: #25204a;
+}
+.logo span,
+.footer-box h2 span{
+    color: #e83e8c;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
