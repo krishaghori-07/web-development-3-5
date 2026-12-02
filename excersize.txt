@@ -15,7 +15,16 @@ Services,Contact)
 11.make one vertical contact us web page.
 12.make one horizontal forgot password page.
 13.make single page website of restaurant menu.
-
+--------------------------------------------------------------------------------------------------------
+html5
+--------------------------------------------------------------------------------------------------------
+1.personal digital id card.
+    -create a digital identity card.
+    -include name,photo,date of birth,email and phone number.
+    -use <figure>,<figcaption> and <address>
+2.restaurant food menu
+    -create a retaurant menu with breakfast,lunch and dinner.
+    -use <section>,<article> and <details>
 ---------------------------------------------------------------------------
 css
 ---------------------------------------------------------------------------
