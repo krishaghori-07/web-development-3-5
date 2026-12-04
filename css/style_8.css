@@ -294,3 +294,107 @@ products
     cursor: pointer;
     transition: 0.3s;    
 }
+.product-info button:hover{
+    background:#e83e8c;
+}
+/*===========================
+offer banner
+=============================*/
+.offer{
+    margin:70px 8%;
+    padding: 75px 30px;
+    text-align: center;
+    background:linear-gradient(120deg,#e83e8c,#8d54cf);
+    border-radius: 15px;
+    color: white;
+}
+.offer-content p{
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+.offer-content h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+.offer .btn{
+    background: white;
+    color: #e83e8c;
+    margin-top: 10px;
+}
+.offer .btn:hover{
+    background:#25204a;
+    color: white;
+}
+/*about section*/
+.about{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 70px 8%;
+}
+.about-image{
+    width: 50%;
+}
+.about-image img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.about-content>p:first-child{
+        color: #e83e8c;
+        letter-spacing: 3px;
+        font-weight: 600;
+        font-size: 13px;
+}
+.about-content h2{
+    color: #25204a;
+    font-size:34px;
+    margin: 15px 0;
+}
+.about-content>p:not(first-child)
+{
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+/*news-letter*/
+.newsletter{
+    background: #fff0f6;
+    text-align: center;
+    padding: 65px 20px;
+}
+.newsletter h2{
+    font-size: 30px;
+    color: #25204a;
+    margin-bottom: 12px;
+}
+.newsletter p{
+    color: #777;
+    margin-bottom:25px;
+}
+.newsletter-form{
+    display: flex;
+    justify-content: center;
+    max-width:500px;
+    margin:auto;
+}
+.newsletter-form input{
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px;
+    outline: none;
+    min-width: 0;
+}
+.newsletter-form input:focus{
+    border-color: #e83e8c;
+}
+.newsletter-form button{
+    padding: 12px 25px;
+    border:none;
+    background-color: #e83e8c;
+    color: white;
+    border-radius:0 6px 6px 0;
+}
