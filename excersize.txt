@@ -41,3 +41,9 @@ css
 -border-radius.
 -gradient backgrounds.
 -smooth-transitions.
+4.nextflix-style-homepage
+-create movie cards,dark theme,hover-zoom and responsive sectoins
+5.beauty-parlour websites
+-create a pink/purple theme,services section,,gallery and appointemtn layout.
+6.car show-room websites
+-create a brown/gray theme,services section,gallery,customer reviews section,online booking,select card modeals by the images and prebooking section.
