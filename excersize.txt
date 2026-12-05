@@ -47,3 +47,5 @@ css
 -create a pink/purple theme,services section,,gallery and appointemtn layout.
 6.car show-room websites
 -create a brown/gray theme,services section,gallery,customer reviews section,online booking,select card modeals by the images and prebooking section.
+7.travel booking website
+-create destinatin cards,search section,navigation and responsive design.
