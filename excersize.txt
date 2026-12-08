@@ -49,3 +49,8 @@ css
 -create a brown/gray theme,services section,gallery,customer reviews section,online booking,select card modeals by the images and prebooking section.
 7.travel booking website
 -create destinatin cards,search section,navigation and responsive design.
+8.navigatin-bar
+-create horizontal navbar
+-use:hover
+-add transition effects
+-make it responsive.
