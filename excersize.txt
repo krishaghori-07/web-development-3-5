@@ -54,3 +54,6 @@ css
 -use:hover
 -add transition effects
 -make it responsive.
+9. education website
+-create Home,About,Courses,Teachers,Student registration and Contact pages.
+10.create a photo gallery using flexbox with different image sizes.
