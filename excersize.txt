@@ -57,3 +57,7 @@ css
 9. education website
 -create Home,About,Courses,Teachers,Student registration and Contact pages.
 10.create a photo gallery using flexbox with different image sizes.
+11.e-commerce product cards
+-create 6 product cards with images,prices,disocunt labels and hover zoom effect.
+12.restaurant website homepage
+-design navbar,hero section,menu cards and footer.
