@@ -61,10 +61,10 @@ css
 -create 6 product cards with images,prices,disocunt labels and hover zoom effect.
 12.restaurant website homepage
 -design navbar,hero section,menu cards and footer.
-
-
 -----------------------------------------------------------------------------
 bootstrap
 -----------------------------------------------------------------------------
 1.create a page with h1 to h6 headings using bootstrap.
 2.create 5 paragraphs using bootstrap text colors and alignment.
+3.create 6 boxes using different background colors.
+4.create success,danger,warning and information alerts.
