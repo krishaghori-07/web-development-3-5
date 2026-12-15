@@ -68,3 +68,6 @@ bootstrap
 2.create 5 paragraphs using bootstrap text colors and alignment.
 3.create 6 boxes using different background colors.
 4.create success,danger,warning and information alerts.
+5.create a social media section with facebook,insagram,whatsapp and youtube icons.
+6.create a login form with person,lock and eye icons.
+7.create navigation bar with home,search,person and gear icons.
