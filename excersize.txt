@@ -71,3 +71,4 @@ bootstrap
 5.create a social media section with facebook,insagram,whatsapp and youtube icons.
 6.create a login form with person,lock and eye icons.
 7.create navigation bar with home,search,person and gear icons.
+8.change the 21_card.html include 3 more cards like the card given in the code.
