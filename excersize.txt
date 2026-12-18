@@ -72,3 +72,9 @@ bootstrap
 6.create a login form with person,lock and eye icons.
 7.create navigation bar with home,search,person and gear icons.
 8.change the 21_card.html include 3 more cards like the card given in the code.
+9.button collection
+-create 8 different buttons.
+-use primary,secondary,success,danger,warning,info,light and dark.
+10.alert messages
+-create 6 different alert messages.
+-display success,error,warning and infromation messages. 
