@@ -78,3 +78,9 @@ bootstrap
 10.alert messages
 -create 6 different alert messages.
 -display success,error,warning and infromation messages. 
+---------------------------------------------------------
+c language
+---------------------------------------------------------
+1.write a c program to check weather a number is positive or negative.
+2.write a c program to check weather a number is even or odd.
+3.write a program to check the person is eligible to vote or not.(age 18 or above)
